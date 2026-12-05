@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="SmartSpendAutomation" verbose="1" parallel="classes" thread-count="1">
+    <test name="All regression and smoke scenarios">
+        <classes>
+            <class name="tests.AccountTests"/>
+            <class name="tests.AddExpenseTests"/>
+            <class name="tests.ExpenseListTests"/>
+            <class name="tests.HomeTests"/>
+            <class name="tests.LoginTests"/>
+            <class name="tests.RegisterTests"/>
+            <class name="tests.ReportsTests"/>
+        </classes>
+    </test>
+</suite>
